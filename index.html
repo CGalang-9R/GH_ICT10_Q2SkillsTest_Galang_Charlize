@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <title>Skills Test</title>
+    <style>
+        body {
+            background-color: rgb(7, 101, 101);
+        }
+
+        h1 {
+            color:rgb(127, 159, 255);
+        }
+        div {
+            white-space: pre-wrap;
+            background-color: rgb(127, 159, 255);
+            margin: 10px;
+            padding: 10px;
+            border-radius: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>School Club Information</h1>
+    <button type="button" py-click="glee" id="glee">Glee Club</button>
+    <button type="button" py-click="VB" id="VB">Volleyball Varsity</button>
+    <button type="button" py-click="BB"id="BB">Basketball Varsity</button>
+    <button type="button" py-click="dance" id="dance">Dance Club/Monarchs</button>
+    <button type="button" py-click="art" id="art">Art Club</button>
+
+    <div id="output"></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
